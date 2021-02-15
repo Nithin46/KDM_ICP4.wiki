@@ -19,3 +19,14 @@ All the mentioned operations are mentioned below.
 [Github](https://github.com/Nithin46/KDM_ICP4)
 
 [Youtube Video](---)
+
+### Screenshots:
+
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/setting%20Pyspark.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Installing%20Hadoop%2C%20Pyspark.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Creating%20the%20Sparksession.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Loading%20the%20.csv%20file.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Actions_Op1.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Actions_Op2%2C3.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Transfermations_Op1%2C2.png)
+![](https://github.com/Nithin46/KDM_ICP4/blob/main/Documents/Transfermations_Op3.png)
