@@ -4,13 +4,19 @@ I have performed the below operations on the data
 
 ### Actions:
 1. Printing all the Column names using column().
+   **data.columns** ->This will print all the column names present in the input file.
 2. Printing only the 'n' number of rows using a "limit()" function.
+   **data.limit(3).collect()** -> Limits the result count to the number specified.
 3. Returns the first row using first().
+   **data.first()** -> It will return first row as output
 
 ### Transformations:
 1. Grouping the data using groupBy()
+   **op1 = data.groupBy('gender').count()** # It will group the data based on "Gender" and display the count of each
 2. Ordering the data using orderBy()
+   **op2 = data.orderBy('InternetService').take(4)** # It will order the data based on "InternetService".
 3. Filter the rows using the given condition [I have used where()]
+   **data.where(data.tenure == 34).collect()** # It will print all the rows where tenure is equal to 34
 
 All the mentioned operations are mentioned below.
 
